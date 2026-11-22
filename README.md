@@ -1,15 +1,15 @@
 # Hi, I'm Kapil Mali! 👋
 
-🎯 **Senior Data Analyst** | · Python · SQL · Power BI · Advanced Excel · Machine Learning · Deep Learning · Natural Language Processing | 5 Years @ Kantar, Pune
+🎯 **Senior Data Analyst** | · GENAI · Agentic AI · Python · Machine Learning · Deep Learning · Natural Language Processing · SQL | 5+ Years @ Kantar, Pune
 
 ---
 
 ## 🚀 About Me
 
-I'm a senior data analyst with **5 years of experience** at **Kantar**, specializing in analytics automation, large-scale survey data processing, and business intelligence. I delivered a **66% reduction in time** through Python automation and managed **9M+ annual records** for global consumer insight projects.
+I'm a senior data analyst with **5 years of experience** at **Kantar**, specializing in analytics automation, handling AI/ML models . I delivered a **66% reduction in time** through Python automation and managed global consumer insight projects.
 
 Currently building end-to-end analytics portfolio projects in **Python, MySQL, Power BI, Machine learning, Deep Learning and Natural Language Processing**,
-targeting a transition into a full-stack **Data Scientist/ AI/ ML roles**.
+targeting a transition into a full-stack **AI/ ML roles**.
 
 ---
 
