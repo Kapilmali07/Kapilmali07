@@ -1,26 +1,25 @@
 # Hi, I'm Kapil Mali! 👋
 
-🎯 **Senior Data Analyst** | · GENAI · Agentic AI · Python · Machine Learning · Deep Learning · Natural Language Processing · SQL | 5+ Years @ Kantar, Pune
+🎯 **AI/ML Consultant** | · GENAI · Agentic AI · Python · Machine Learning · Deep Learning · Natural Language Processing · SQL | 5+ Years @ Kantar, Pune
 
 ---
 
 ## 🚀 About Me
 
-I'm a senior data analyst with **5 years of experience** at **Kantar**, specializing in analytics automation, handling AI/ML models . I delivered a **66% reduction in time** through Python automation and managed global consumer insight projects.
-
-Currently building end-to-end analytics portfolio projects in **Python, MySQL, Power BI, Machine learning, Deep Learning and Natural Language Processing**,
-targeting a transition into a full-stack **AI/ ML roles**.
+I'm a AI/ML Consultant with **5 years of experience** at **Kantar**, specializing in handling AI/ML models . I delivered a **66% reduction in time** through Python automation and managed global consumer insight projects.
 
 ---
 
 ## 🛠 Skills
 
-- **Languages & Analysis:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, MySQL
-- **Machine Learning:** Scikit-learn, Regression, Classification, Clustering, Feature Engineering, Model Evaluation, Hyperparameter Tuning
-- **Deep Learning** Tensorflow, Keras, Pytorch, ANN, RNN, LSTM, GRU, CNN, Transformer, NLP
-- **BI & Visualization:** Power BI, DAX, KPI Dashboards, Slicers, Data Modeling, ELT/ ETL, Advanced Excel, Tableau
-- **Statistical Analysis:** Hypothesis Testing, T-Test, Z-Test, ANOVA, Chi-Square Test, Correlation, Significance Testing, Weighting, EDA, Feature Engineering
-- **Tools:** GIT, GitHub, Jupyter Notebook, Google Colab, VS Code, IBM SPSS Dimensions, FASTAPI, DOCKER
+- **Generative AI:** Large Language Models LLMs (GPT-4o, Claude, Gemini), Prompt Engineering, LangChain, Chains, Pydantic Output Parsing, Embeddings, Function/Tool Calling, LangChain Agents
+- **Agentic AI:** LangGraph, LangSmith, Retrieval-Augmented Generation RAG, Corrective RAG, SelfRAG, Human-in-the-Loop (HITL)
+- **Agentic AI Security:** Vectorless RAG, Reranking, Memory Mem0, Nemo Guardrails, LLM GatewaysPortKey& Evaluations DeepEval
+- **Programming and Database:** Python, NumPy, Pandas, Matplotlib, Seaborn, PostgreSQL, MYSQL
+- **API Development & Deployment:** FastAPI, Pydantic, Docker, Git, GitHub Actions (CI/CD)
+- **Machine Learning:** Scikit-learn, XGBoost, Regression, Classification, Clustering, Feature Engineering, Predictive Modeling, Ensemble Methods, Model Evaluation, Hyperparameter Fine Tuning, Precision, Recall, F1-Score, ROC-AUC, Confusion Matrix
+- **Deep Learning:** TensorFlow, Keras, Neural Networks, ANN, CNN, RNN, LSTM, GRU, Data Augmentation, Transfer Learning, ReLU, Softmax, Sigmoid Activations, Optimizes
+- **Natural Language Processing:** Count Vectorizer, TF-IDF, Word2Vec, Transformers, Hugging Face
 
 ---
 
