@@ -1,12 +1,12 @@
 # Hi, I'm Kapil Mali! 👋
 
-🎯 **AI/ML Consultant** | · GENAI · Agentic AI · Python · Machine Learning · Deep Learning · Natural Language Processing · SQL | 5+ Years @ Kantar, Pune
+🎯 **AI/ML Engineer** | · GENAI · Agentic AI · Python · Machine Learning · Deep Learning · Natural Language Processing · SQL | 5+ Years @ Kantar, Pune
 
 ---
 
 ## 🚀 About Me
 
-I'm a AI/ML Consultant with **5 years of experience** at **Kantar**, specializing in handling AI/ML models . I delivered a **66% reduction in time** through Python automation and managed global consumer insight projects.
+I'm a AI/ML Engineer with **5 years of experience** at **Kantar**, specializing in handling AI/ML models . I delivered a **66% reduction in time** through Python automation and managed global consumer insight projects.
 
 ---
 
